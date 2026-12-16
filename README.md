@@ -18,6 +18,6 @@ Avec Chrome ou Safari, au clavier, à la manette, ou au doigt sur une tablette o
 
 Au doigt : joystick à gauche, boutons à droite, et on glisse sur le reste de l'écran pour tourner la caméra.
 
-La partie est enregistrée dans le navigateur. Pour la garder ou la reprendre sur un autre ordinateur : Menu, Sauvegarde, « Copier dans un fichier ».
+Le navigateur garde jusqu'à quatre parties. Pour en copier une ou la reprendre sur un autre ordinateur : Menu, Sauvegarde, « Copier dans un fichier ».
 
 Les crédits et les licences sont dans [LICENCES.md](LICENCES.md).
