@@ -3,7 +3,7 @@ Un petit jeu d'aventure en 3D : explore la forêt, aide les habitants, résous d
 
 **Jouer : https://matthieu-bouquet.github.io/ambria/**
 
-Sur un ordinateur, avec Chrome ou Safari, au clavier ou à la manette.
+Avec Chrome ou Safari, au clavier, à la manette, ou au doigt sur une tablette ou un téléphone tenu en largeur.
 
 | | Clavier | Manette |
 |---|---|---|
@@ -12,6 +12,8 @@ Sur un ordinateur, avec Chrome ou Safari, au clavier ou à la manette.
 | Courir, retour | Maj | ○ |
 | Changer de vue | E | △ |
 | Menu | Échap | Options |
+
+Au doigt : joystick à gauche, boutons à droite, et on glisse sur le reste de l'écran pour tourner la caméra.
 
 La partie est enregistrée dans le navigateur. Pour la garder ou la reprendre sur un autre ordinateur : Menu, Sauvegarde, « Copier dans un fichier ».
 
