@@ -1,4 +1,7 @@
 # Ambria
+
+[![Une héroïne et sa créature Tisonet sur la place d'un village, près d'une fontaine](ambria.jpg)](https://matthieu-bouquet.github.io/ambria/)
+
 Un petit jeu d'aventure en 3D : explore la forêt, aide les habitants, résous des énigmes et rencontre des créatures.
 
 **Jouer : https://matthieu-bouquet.github.io/ambria/**
