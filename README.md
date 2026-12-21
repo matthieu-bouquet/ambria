@@ -20,4 +20,11 @@ Au doigt : joystick à gauche, boutons à droite, et on glisse sur le reste de l
 
 Le navigateur garde jusqu'à quatre parties. Pour en copier une ou la reprendre sur un autre ordinateur : Menu, Sauvegarde, « Copier dans un fichier ».
 
+## Installer le jeu
+
+- **Chrome, sur ordinateur** : ouvre la page du jeu, puis clique sur l'icône d'installation à droite de la barre d'adresse.
+- **iPad, iPhone** : dans Safari, Partager, puis « Sur l'écran d'accueil ». L'appli a ses propres parties : pour reprendre celle de Safari, copie-la d'abord dans un fichier.
+
+Une fois ouvert avec une connexion, le jeu marche aussi hors ligne. Les mises à jour se font toutes seules à l'ouverture, sans toucher aux parties.
+
 Les crédits et les licences sont dans [LICENCES.md](LICENCES.md).
