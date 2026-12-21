@@ -14,7 +14,8 @@ Avec Chrome ou Safari, au clavier, à la manette, ou au doigt sur une tablette o
 | Agir, valider | Entrée ou Espace | ✕ |
 | Courir, retour | Maj | ○ |
 | Changer de vue | E | △ |
-| Menu | Échap | Options |
+| Menu | M ou Échap | Options |
+| Plein écran | F | dans le menu, Réglages |
 
 Au doigt : joystick à gauche, boutons à droite, et on glisse sur le reste de l'écran pour tourner la caméra.
 
